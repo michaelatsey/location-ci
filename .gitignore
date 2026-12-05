@@ -1,0 +1,14 @@
+# ---------------------------------------------------------------------------
+# Environment / secrets
+# Denied to Claude in .claude/settings.json; review.sh copies and hashes only
+# files git does not ignore, and review.test.sh relies on .env.* being ignored.
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+
+# ---------------------------------------------------------------------------
+# Generated tooling output
+# ---------------------------------------------------------------------------
+# Written by the InstructionsLoaded hook of .claude/settings.json.
+.claude/logs/
